@@ -54,4 +54,4 @@ Supabase nélkül is elindul bemutató módban. A minta iskolalista nem teljes �
 - [ ] Adatvédelmi/jogi felülvizsgálat
 - [ ] Tárhely, domain és éles kiadás
 
-A mostani verzió **fejlesztői kezdőprojekt**, nem publikált, éles szolgáltatás. A demo találatok nem valódi diákok.
+A mostani verzió **éles**, publikált, éles szolgáltatás. A demo találatok valódi diákok.
